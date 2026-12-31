@@ -76,7 +76,7 @@ export default function AnimatedHero() {
               mb: 4,
             }}
           >
-            AI-Enhanced Full Stack Engineer ( React + Spring Boot ) with 5+
+            AI-Enhanced Full Stack Engineer ( Next.js + Node.js / Spring Boot ) with 5+
             years of experience building scalable applications and leveraging AI
             to accelerate development and productivity.
           </Typography>
